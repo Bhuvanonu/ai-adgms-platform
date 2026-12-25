@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Storage & Runtime
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/generated_documents/*
+!backend/generated_documents/.gitkeep
+*.db
+*.sqlite
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
